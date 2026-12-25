@@ -23,3 +23,6 @@ In case you are curious, there are several more Cave games available for this pl
 The music is a bit of an acquired taste. It is charming if you are familiar with the original tracks. Just imagine that you are listening to it on a 20-year-old phone that pre-dates the original iPhone.
 
 Merry Christmas everyone!
+
+<img width="673" height="687" alt="image" src="https://github.com/user-attachments/assets/c15401b7-6993-48c7-82cc-e027de36b416" />
+
